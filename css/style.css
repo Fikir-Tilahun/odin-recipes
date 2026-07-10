@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+h1{
+    text-align: center;
+    color: brown;
+}
+
+.card.recipes{
+    background-color: #cbc4c4;
+    width: 300px;
+    height: 100px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.recipes ul{
+    padding: 1opx;
+}
+.recipes li{
+    margin: 8px 0;
+    color:brown;
+}
+
+card.left{
+    background-color: #cbc4c4;
+    width: 300px;
+    height: 400px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+
